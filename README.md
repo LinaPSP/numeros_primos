@@ -55,6 +55,10 @@ Este proyecto es de código abierto y libre de usar para fines educativos o recr
 ---
 Hecho con ❤️ por [Lina Paola Solórzano Prieto](https://github.com/LinaPSP)
 
+## Licencia
+
+Código bajo [MIT](LICENSE).
+
 ---
 
 <sub>Un trabajo de <b>Lina Paola Solórzano Prieto</b>, arquitecta · <a href="https://atmosferas.xyz">atmosferas.xyz</a> · <a href="https://github.com/LinaPSP">más trabajos</a></sub>
