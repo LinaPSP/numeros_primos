@@ -1,3 +1,12 @@
+<p align="center">
+  <img src=".github/header.svg" alt="Prime Scan Party: detector de números primos en tiempo real"/>
+</p>
+
+<p align="center">
+  <a href="https://linapsp.github.io/numeros_primos/"><img src="https://img.shields.io/badge/Ver-en_vivo-b0603f?style=flat-square&labelColor=1d1c1a&logo=githubpages&logoColor=fbf9f4" alt="Ver"/></a>
+  <img src="https://img.shields.io/badge/HTML-JS-4a4743?style=flat-square&labelColor=1d1c1a&logo=javascript&logoColor=fbf9f4" alt="HTML"/>
+</p>
+
 # 🎈 Prime Scan Party - Detector de Números Primos
 
 ¡Una forma vibrante, colorida y divertida de explorar el mundo de las matemáticas! **Prime Scan Party** es una aplicación web de una sola página (SPA) que identifica números primos en tiempo real con una interfaz dinámica, animaciones de confeti y elementos flotantes.
@@ -44,4 +53,8 @@ Para garantizar la eficiencia, el detector utiliza el siguiente algoritmo:
 Este proyecto es de código abierto y libre de usar para fines educativos o recreativos. 
 
 ---
-Hecho con ❤️ por [Tu Nombre/Usuario]
+Hecho con ❤️ por [Lina Paola Solórzano Prieto](https://github.com/LinaPSP)
+
+---
+
+<sub>Un trabajo de <b>Lina Paola Solórzano Prieto</b>, arquitecta · <a href="https://atmosferas.xyz">atmosferas.xyz</a> · <a href="https://github.com/LinaPSP">más trabajos</a></sub>
